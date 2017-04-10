@@ -1,2 +1,2 @@
-*New Predicates
-*Bugs
+* New Predicates
+* Bugs
