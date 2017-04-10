@@ -7,6 +7,15 @@ The following predicates were necessary to be created in order to preserve the p
 
 predicate	DataType	Column
 
+| predicate        | DataType           | Dataset Column  |
+| ------------- |:-------------:| -----:|
+| http://purl.org/dc/elements/1.1/source  | http://www.w3.org/ns/r2rml#Literal | Quellen |
+| hp:childComment      | http://www.w3.org/ns/r2rml#Literal     |   Kinder |
+| hp:registryFolder | http://www.w3.org/ns/r2rml#Literal      |    Karteikasten |
+| hp:registryCollection | http://www.w3.org/ns/r2rml#Literal      |    Erfassungs-Nr |
+| hp:registrySort | http://www.w3.org/ns/r2rml#Literal      |    Sort-Nr |
+| foaf:title | http://www.w3.org/ns/r2rml#Literal      |    Präfix |
+
 http://purl.org/dc/elements/1.1/source	http://www.w3.org/ns/r2rml#Literal	Quellen
 
 hp:childComment http://www.w3.org/ns/r2rml#Literal	Kinder
