@@ -21,6 +21,8 @@ foaf:title      http://www.w3.org/ns/r2rml#Literal Präfix
 
 ### Bugs in SPARQLMAP tool
 
+The following issues were reported during the dataset conversion.
+
 https://github.com/tomatophantastico/sparqlmap/issues/15
 https://github.com/tomatophantastico/sparqlmap/issues/14
 https://github.com/tomatophantastico/sparqlmap/issues/13
