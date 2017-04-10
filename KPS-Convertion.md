@@ -6,6 +6,7 @@
 The following predicates were necessary to be created in order to preserve the provenance as well as the data source information.
 
 predicate	Type	Column
+
 http://purl.org/dc/elements/1.1/source	http://www.w3.org/ns/r2rml#Literal	Quellen
 
 hp:childComment http://www.w3.org/ns/r2rml#Literal	Kinder
