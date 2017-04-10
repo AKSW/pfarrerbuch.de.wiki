@@ -24,4 +24,5 @@ foaf:title      http://www.w3.org/ns/r2rml#Literal Präfix
 https://github.com/tomatophantastico/sparqlmap/issues/15
 https://github.com/tomatophantastico/sparqlmap/issues/14
 https://github.com/tomatophantastico/sparqlmap/issues/13
+https://github.com/tomatophantastico/sparqlmap/issues/12
 https://github.com/tomatophantastico/sparqlmap/issues/11
