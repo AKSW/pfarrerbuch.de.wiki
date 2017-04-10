@@ -1,7 +1,8 @@
 
 
 
-# New Predicates
+## New Predicates
+
 The following predicates were necessary to be created in order to preserve the provenance as well as the data source information.
 
 predicate	Type	Column
@@ -12,7 +13,8 @@ hp:registryCollection http://www.w3.org/ns/r2rml#Literal http://www.w3.org/ns/r2
 hp:registrySort http://www.w3.org/ns/r2rml#Literal Sort-Nr
 foaf:title      http://www.w3.org/ns/r2rml#Literal Präfix
 
-#Bugs in SPARQLMAP tool
+##Bugs in SPARQLMAP tool
+
 https://github.com/tomatophantastico/sparqlmap/issues/15
 https://github.com/tomatophantastico/sparqlmap/issues/14
 https://github.com/tomatophantastico/sparqlmap/issues/13
